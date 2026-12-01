@@ -21,7 +21,7 @@ jobs:
       - name: Instalar Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: "20"
 
       - name: Validar codigo HTML
         run: |
@@ -45,7 +45,7 @@ jobs:
       - name: Subir los archivos del CV
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: "."
 
       - name: Desplegar en la web
         id: deployment
